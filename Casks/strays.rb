@@ -1,20 +1,21 @@
 cask "strays" do
-  version "1.3"
-  sha256 "6693b34371995d53f49bf31e3b24ac7c8ce66c6fbe2c8d08199318dc5d3f1b89"
+  version "2.0.0"
+  sha256 "c8a9e11d19d794851a21737aff7029c43e0d0842fa463863a044f81c947f7f0a"
 
   url "https://github.com/hyppe-cc/strays/releases/download/v#{version}/Strays-#{version}.zip"
   name "Strays"
-  desc "Find, play and clear lost photos, videos and music"
+  desc "Shows scattered files in one place"
   homepage "https://github.com/hyppe-cc/strays"
 
-  depends_on macos: :sonoma
+  depends_on arch: :arm64
+  depends_on macos: :sequoia
 
   app "Strays.app"
 
   uninstall quit: "sh.hyppe.strays"
 
   zap trash: [
-    "~/Library/Containers/sh.hyppe.strays",
     "~/Library/Application Scripts/sh.hyppe.strays",
+    "~/Library/Containers/sh.hyppe.strays",
   ]
 end
