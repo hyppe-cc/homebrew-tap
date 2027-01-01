@@ -1,6 +1,6 @@
 cask "strays" do
-  version "2.2.0"
-  sha256 "5a4093b72f65c0e6767e81f7a282fdc22601438639f1217b13a1245b5e08943b"
+  version "2.3.0"
+  sha256 "2050924d4265a957657600ad4ac1762b5d4ddc2a1e4287db2ead3c2e372a4c04"
 
   url "https://github.com/hyppe-cc/strays/releases/download/v#{version}/Strays-#{version}.zip"
   name "Strays"
